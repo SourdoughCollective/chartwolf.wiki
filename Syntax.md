@@ -14,12 +14,12 @@
 
 1. The title of the table will usually be expressed through a normal highlighted cell at the top of the table.
 2. Defining a 'child item' is the hard part of this syntax. Essentially:
- - children of a stack item share its width.
- - children of a rack item share its height.
- - one can have multiple levels of children (i.e. grandchildren, etc.)
- - If there are several levels of children, the width/height of the table is shared equally between them.
- - children items do not need to be of the same 'kind' as their parent i.e.
-  - a stack item could have a rack of children, and a rack item could have a stack of children, etc.
+  - children of a stack item share its width.
+  - children of a rack item share its height.
+  - one can have multiple levels of children (i.e. grandchildren, etc.)
+  - If there are several levels of children, the width/height of the table is shared equally between them.
+  - children items do not need to be of the same 'kind' as their parent i.e.
+    - a stack item could have a rack of children, and a rack item could have a stack of children, etc.
 
 # Examples
 
