@@ -2,13 +2,13 @@
 
 | Item | example | notes |
 |------|---------|------|
-| comment | `# sentence` | Note the space after the hash |
-| node name | `#Aristotles_Functional_Argument` | (1) No space after hash. (2) This is the first line of node |
-| style | `{{default}}` | Second line of node (TODO: append to first line) |
-| vertical list ("stack") item | `- sentence` |  |
-| horizontal list ("rack") item | `+ sentence` |  |
-| highlight cell | `-* sentence` or `+* sentence` | font colour becomes background colour and vice versa |
-| child item | ` - sentence` or ` + sentence` | indent by one space to create a child item (see below for explanation) |
+| Comment | `# sentence` | Note the space after the hash |
+| Node name | `#Aristotles_Functional_Argument` | (1) No space after the hash. (2) This is the first line of the node |
+| Table style | `{{default}}` | Second line of node (TODO: alternatively, append to first line) |
+| Vertical list ("stack") item | `- sentence` |  |
+| Horizontal list ("rack") item | `+ sentence` |  |
+| Highlight item | `-* sentence` or `+* sentence` | (1) Font colour becomes background colour and vice versa. (2) Usually used for title cells |
+| Child item | ` - sentence` or ` + sentence` | Indent by one space to create a child item (see below for explanation) |
 
 ## Notes
 
