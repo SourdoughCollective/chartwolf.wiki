@@ -36,10 +36,12 @@
 produces:
 ```
 Aristotles_Functional_Argument [label = <
-<TR><TD>Aristotle's Functional Argument</TD></TR>
+<TABLE ALIGN="LEFT" BORDER="3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" STYLE="ROUNDED" COLOR="BLUE4">
+<TR><TD BGCOLOR="BLUE4"><FONT COLOR="WHITE">Aristotle's Functional Argument</FONT></TD></TR>
 <TR><TD>Step 1</TD></TR>
 <TR><TD>Step 2</TD></TR>
-<TR><TD>Step 3</TD></TR>>, color = blue4, shape = plaintext, style = solid]
+<TR><TD>Step 3</TD></TR>
+</TABLE>>, shape = plaintext]
 ```
 
 ## Example 2
@@ -55,8 +57,10 @@ Aristotles_Functional_Argument [label = <
 produces:
 ```
 Varieties_of_Utilitarianism [label = <
-<TR><TD>Varieties of Utilitarianism</TD></TR>
-<TR><TD>Variety 1</TD><TD>Variety 2</TD><TD>Variety 3</TD></TR>>, color = blue4, shape = plaintext, style = solid]
+<TABLE ALIGN="LEFT" BORDER="3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" STYLE="ROUNDED" COLOR="BLUE4">
+<TR><TD BGCOLOR="BLUE4"><FONT COLOR="WHITE">Varieties of Utilitarianism</FONT></TD></TR>
+<TR><TD>Variety 1</TD><TD>Variety 2</TD><TD>Variety 3</TD></TR>
+</TABLE>>, shape = plaintext]
 ```
 
 ## Example 3
@@ -75,8 +79,10 @@ Varieties_of_Utilitarianism [label = <
 produces:
 ```
 Aristotles_Argument_with_Comments [label = <
-<TR><TD>Aristotle's Argument</TD></TR>
+<TABLE ALIGN="LEFT" BORDER="3" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" STYLE="ROUNDED" COLOR="BLUE4">
+<TR><TD BGCOLOR="BLUE4"><FONT COLOR="WHITE">Aristotle's Argument</FONT></TD></TR>
 <TR><TD>Step 1</TD><TD>Comment on Step 1</TD></TR>
 <TR><TD>Step 2</TD><TD>Comment on Step 2</TD></TR>
-<TR><TD>Step 3</TD><TD>Comment on Step 3</TD></TR>>, color = blue4, shape = plaintext, style = solid]
+<TR><TD>Step 3</TD><TD>Comment on Step 3</TD></TR>
+</TABLE>>, shape = plaintext]
 ```
