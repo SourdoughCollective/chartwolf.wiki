@@ -14,8 +14,9 @@
 
 1. The title of the table will usually be expressed through a normal highlighted cell at the top of the table.
 2. Defining a 'child item' is the hard part of this syntax. Essentially:
-  - Children of a stack item share its width.
-  - Children of a rack item share its height.
+  - The child of a stack item is of equal width to its parent.
+  - The child of a rack item is of equal height to its parent.
+  - An item can have multiple children -- these will divide the relevant dimension equally amongst themselves (children of stack share width, children of rack share height).
   - One can have multiple levels ('generations') of children (i.e. grandchildren, etc.)
   - If there are several generations, the width/height of the table is shared equally between them.
   - Children items do not need to be of the same 'kind' as their parent i.e.
